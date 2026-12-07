@@ -4,7 +4,7 @@
   "source": "read-only SQLite snapshot of the laboratory LIVE executor",
   "containsMultipleStrategies": true,
   "excludedPredecessorTrades": 5,
-  "generatedAt": "2026-12-05T21:10:12.992276+00:00",
+  "generatedAt": "2026-12-06T21:10:24.359662+00:00",
   "daily": [
     {
       "dateMsk": "2026-09-15",
