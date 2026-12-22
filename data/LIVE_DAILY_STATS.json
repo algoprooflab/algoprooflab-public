@@ -4,7 +4,7 @@
   "source": "read-only SQLite snapshot of the laboratory LIVE executor",
   "containsMultipleStrategies": true,
   "excludedPredecessorTrades": 5,
-  "generatedAt": "2026-12-20T21:10:13.773200+00:00",
+  "generatedAt": "2026-12-21T21:10:05.426094+00:00",
   "daily": [
     {
       "dateMsk": "2026-09-15",
@@ -581,15 +581,24 @@
       "winRatePercent": 50.0,
       "stakeUsdc": 13.325,
       "netPnlUsdcAfterFees": -1.325
+    },
+    {
+      "dateMsk": "2026-12-21",
+      "settledTrades": 5,
+      "wins": 1,
+      "losses": 4,
+      "winRatePercent": 20.0,
+      "stakeUsdc": 31.766,
+      "netPnlUsdcAfterFees": -20.227538
     }
   ],
   "cumulative": {
     "dateMsk": null,
-    "settledTrades": 724,
-    "wins": 403,
-    "losses": 321,
-    "winRatePercent": 55.663,
-    "stakeUsdc": 17578.482331,
-    "netPnlUsdcAfterFees": 41.977537
+    "settledTrades": 729,
+    "wins": 404,
+    "losses": 325,
+    "winRatePercent": 55.4184,
+    "stakeUsdc": 17610.248331,
+    "netPnlUsdcAfterFees": 21.749999
   }
 }
